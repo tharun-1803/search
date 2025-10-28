@@ -1,0 +1,17 @@
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.title{
+    font-family: "Roboto";
+    font-size: 32px;
+    color: #183b56;
+    margin-bottom: 30px;
+}
+
+.span{
+    color: red;
+    margin-left: 60px;
+}
